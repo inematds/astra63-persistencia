@@ -10,7 +10,7 @@ This calculator helps you decide whether you have time to let your AI work longe
 
 ## 📖 User guide
 
-Full guide **https://inematds.github.io/astra63-persistencia/guia/en/**
+Full guide: **https://inematds.github.io/astra63-persistencia/guia/en/**
 
 Open the calculator in your browser (in Portuguese) at https://inematds.github.io/astra63-persistencia/kit/
 
@@ -22,8 +22,8 @@ Open the calculator in your browser (in Portuguese) at https://inematds.github.i
 I want to decide whether to let an AI work on my task for hours or use the shorter mode. Help me decide before you start the task.
 
 Published results for GPT-6.3 Astra, for reference:
-- Math research: 67.3% correct in máximo mode (reported average of 44 minutes) and 78.5% in persistente mode (780 minutes).
-- KernelGen 1P, a highly specialized coding test: 60.8% in máximo mode (39 minutes) and 76.5% in persistente mode (1164 minutes).
+- Math research: 67.3% correct in Maximum mode (reported average of 44 minutes) and 78.5% in Persistent mode (780 minutes).
+- KernelGen 1P, a highly specialized coding test: 60.8% in Maximum mode (39 minutes) and 76.5% in Persistent mode (1164 minutes).
 The scores come from OpenAI. The times are reported averages and may vary.
 
 1. Ask what the task is, when it’s due, and how much time I need to review the answer. Wait for my reply.

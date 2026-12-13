@@ -1,16 +1,16 @@
-# ¿Vale esperar 13 horas? · El modo persistente de GPT-6.3 Astra
+# ¿Vale la pena esperar 13 horas? · El modo persistente de GPT-6.3 Astra
 
-[![¿Vale esperar 13 horas? Con más tiempo, hubo más aciertos. ¿Te alcanza el tiempo?](guia/assets/banner-es.jpg)](https://inematds.github.io/astra63-persistencia/guia/es/)
+[![¿Vale la pena esperar 13 horas? Con más tiempo, hubo más aciertos. ¿Te alcanza el tiempo?](guia/assets/banner-es.jpg)](https://inematds.github.io/astra63-persistencia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-Una calculadora para cuando tienes una hora de entrega y quieres saber si vale la pena dejar que la IA trabaje más tiempo. GPT-6.3 Astra, la IA de OpenAI, incorporó un modo persistente que sigue trabajando durante horas en el mismo problema. En una prueba de matemáticas acertó más, 78,5 % frente a 67,3 %, pero el tiempo promedio reportado fue de 13 horas frente a 44 minutos. Escribes cuántas horas tienes y ves qué modo cabe en tu plazo. También encontrarás una instrucción lista para pegar en tu IA y tomar la decisión con ella. Para usar la calculadora, solo necesitas un navegador.
+Una calculadora para cuando tienes una hora de entrega y quieres saber si vale la pena dejar que la IA trabaje más tiempo. GPT-6.3 Astra, la IA de OpenAI, incorporó un modo persistente que sigue trabajando durante horas en el mismo problema. En una prueba de matemáticas acertó más, 78,5% frente a 67,3%, pero el tiempo promedio reportado fue de 13 horas frente a 44 minutos. Escribes cuántas horas tienes y ves qué modo cabe en tu plazo. También encontrarás una instrucción lista para pegar en tu IA y tomar la decisión con ella. Para usar la calculadora, solo necesitas un navegador.
 
 ## 📖 Guía de uso
 
-Guía completa **https://inematds.github.io/astra63-persistencia/guia/es/**
+Guía completa: **https://inematds.github.io/astra63-persistencia/guia/es/**
 
 Abre la calculadora en tu navegador (en portugués) https://inematds.github.io/astra63-persistencia/kit/
 
@@ -38,7 +38,7 @@ Escribe con palabras sencillas.
 ## Límites
 
 - Los porcentajes de acierto provienen de evaluaciones internas de OpenAI con problemas difíciles.
-- Los tiempos son promedios reportados en un análisis del lanzamiento. El anuncio no incluye esos tiempos y el INEMA no los midió.
+- Los tiempos son promedios reportados en un análisis del lanzamiento. El anuncio no incluye esos tiempos y INEMA no los midió.
 - Un promedio no garantiza una hora de entrega.
 - No medimos el costo ni el consumo de la suscripción.
 
