@@ -1,6 +1,16 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GPT-6.3 Astra · What's the wait worth? | INEMA</title><meta name="description" content="Compare the accuracy gain with the reported runtime. Try a deadline that makes sense for your workflow."><meta property="og:image" content="https://inematds.github.io/astra63-persistencia/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/astra63-persistencia/guia/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/astra63-persistencia/guia/en/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/astra63-persistencia/guia/es/">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worth waiting 13 hours? — Choose the AI mode that fits your deadline</title>
+<meta name="description" content="GPT-6.3 Astra’s persistent mode gets more answers right, but it can take 13 hours on average. Enter your deadline in the calculator to see if the mode fits. Free at inema.club.">
+<meta property="og:title" content="The AI gets more answers right. But it takes 13 hours. What’s your deadline?">
+<meta property="og:description" content="Enter your deadline in the calculator to see which mode fits. Free at inema.club.">
+<meta property="og:image" content="https://inematds.github.io/astra63-persistencia/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/astra63-persistencia/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/astra63-persistencia/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/astra63-persistencia/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -261,45 +271,403 @@
     .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
   }
 
-#verificar{scroll-margin-top:85px}
-#verificar .verificador-campo{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin:8px 0 12px}
-#verificar label{font-weight:600}
-#verificar input{flex:1 1 240px;min-width:0;width:100%;box-sizing:border-box;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font:inherit}
-#verificar input:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
-#verificar .btn{cursor:pointer}
-#resultado-verificador{margin-top:16px;overflow-wrap:anywhere}
-#resultado-verificador:empty,#resultado-verificador strong:empty,#resultado-verificador p:empty{display:none}
-#resultado-verificador p{white-space:pre-wrap;margin:6px 0 0}
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
 
-body{overflow-wrap:anywhere} .boxgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(254px,100%),1fr));gap:18px;margin:20px 0}.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0} .tile p,.tile h3{margin:10px 0}.full{width:100%;display:block;border-radius:16px;margin:20px 0}.exp{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;margin:25px 0}.exp svg{width:100%;background:#16161e;border-radius:18px}.chart{font:800 24px Sora,system-ui;fill:white}.tab{width:100%;table-layout:fixed;border-collapse:collapse;margin:26px 0}.tab :is(th,td){padding:12px 6px;border-bottom:1px solid var(--line);text-align:left;white-space:normal}.topo button{color:var(--txt);font:inherit;background:none;border:0;cursor:pointer}.topo .wrap{flex-wrap:wrap}.hero .marcao .nm{font-size:clamp(24px,3vw,42px)}.serie{display:flex;gap:16px;flex-wrap:wrap}#pedidoTxt{white-space:pre-wrap;max-width:100%}@media(max-width:760px){.exp{grid-template-columns:1fr}.topo .wrap{gap:8px}.topo button{font-size:13px}.tab{font-size:14px}.hero .manchete .l{white-space:normal}} </style></head><body>
-<div class="topo"><div class="wrap"><span class="marca"><a class="logo" href="#top">Astra / 03</a> | <a class="inema" href="https://inema.club">INEMA.CLUB</a> - <a class="pro" href="https://inema.pro">PRO</a></span><nav class="menu"><a href="#passos">How it works</a><a href="#comecar">In practice</a></nav><span class="lang"><a href="../">PT</a><a class="on" href="../en/">EN</a><a href="../es/">ES</a></span><button id="tema">Light theme</button></div></div>
-<header class="hero" id="top"><div class="wrap"><div class="h-top"><h1><span class="marcao"><span class="nm">GPT-6.3 Astra</span> <span class="esp">Persistence</span></span>
-<span class="manchete"><span class="l">You have one hour.</span> <span class="l">The AI asks for thirteen.</span> <span class="l"><em>Is it worth the wait?</em></span></span></h1><p class="lead">Compare the accuracy gain with the reported runtime. Try a deadline that makes sense for your workflow.</p></div>
-<figure class="f2"><img src="../assets/banner-en.jpg" alt="GPT-6.3 Astra · Persistence" width="1400" height="788"></figure>
-<div class="h-bot"><div class="cta"><a class="btn" href="../../kit/">Open the kit in Portuguese ↗</a><a class="btn ghost" href="#comecar">Copy the prompt and get started</a></div><ul class="fatos" id="pontos"><li>✓ Tool in Portuguese</li><li>✓ No sign-up required</li><li>✓ Verifiable example</li></ul></div>
-<figure class="f1"><img src="../assets/hero.jpg" alt="What's the wait worth?"></figure></div></header><main><section id="resumo"><div class="wrap"><div class="kicker">In one sentence</div><h2>What's the wait worth?</h2><p>Astra's persistent mode can review attempts for hours. In mathematical research, the published success rate rose from 67.3% to 78.5%. How long can you wait for that gain?</p></div></section>
+  .veredito.on{opacity:1}
+  .raia{position:relative;padding-bottom:30px}
+  .pista{height:34px;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  .pista i{display:block;height:100%;width:0;transition:width 1.6s linear,opacity .3s!important}.pista i.on{width:var(--w)}
+  .pista .cb{background:var(--ok)}.pista .nc{background:linear-gradient(90deg,var(--ok) 61.5%,var(--bad) 61.5%)}
+  .limite{position:absolute;left:57.1%;top:22px;bottom:8px;border-left:3px solid var(--amb)}
+  .limite b{position:absolute;left:8px;bottom:-6px;font:800 .95rem Sora,sans-serif;white-space:nowrap}
+  .cem{position:relative;width:100%;aspect-ratio:20/5.2;display:block;background:radial-gradient(circle at center,var(--dash) 34%,transparent 37%) 0 0/5% 20%}
+  .cem i{position:absolute;inset:0;background:radial-gradient(circle at center,var(--ok) 34%,transparent 37%) 0 0/5% 20%}
+  .cem i:first-child{clip-path:polygon(0 0,100% 0,100% 60%,35% 60%,35% 80%,0 80%)}
+  .cem i:last-child{background-image:radial-gradient(circle at center,var(--fill) 34%,transparent 37%);clip-path:polygon(35% 60%,90% 60%,90% 80%,35% 80%)}
+  .scan .cem [data-at]{opacity:0}.scan .cem [data-at].on{opacity:1}
+  .leg2{display:flex;gap:18px;margin-top:12px;font:600 .92rem Sora,sans-serif}.leg2 b{font-size:1.5rem}.leg2 span:first-child b{color:var(--ok)}.leg2 span:last-child b{color:var(--amb)}
+  .noite{display:block;width:100%;height:auto}.noite text{font:600 12.5px Sora,sans-serif;fill:var(--mut)}
+  .noite .esc{fill:var(--card);stroke:var(--line)}.noite .chao{stroke:var(--dash);stroke-width:2}
+  .noite .l1{stroke:var(--ok);stroke-width:12}.noite .l2{stroke:var(--fill);stroke-width:12}
+  .noite .tx{fill:var(--ok);font-weight:800;font-size:14px}.noite .tx2{fill:var(--txt);font-weight:800;font-size:14px}
+  .tabela td{white-space:nowrap}.numero b{font-size:1.9rem}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">⏳ Worth waiting 13 hours?</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">3 time frames</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
+  <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="nm">Worth waiting 13 hours?</span> <span class="esp">Astra’s persistent mode</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">Wait 13 hours for an AI?</span> <span class="l">It gets more right, yes.</span> <span class="l"><em>But can you wait?</em></span></span>
+    </h1>
+    <p class="lead">GPT-6.3 Astra, OpenAI’s AI model, has a new mode that can spend hours on a single problem. On a math test, its accuracy rose from 67.3% to 78.5%. Enter your deadline in the calculator to see if you have enough time to wait.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-en.jpg" alt="Worth waiting 13 hours? More time meant more correct answers. Can you wait that long?" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Copy the prompt and get started</a>
+      <a class="btn ghost" href="../../kit/">Open the calculator (in Portuguese)</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free to use, with no sign-up or coding required.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>The calculator opens in your browser. You don’t need Astra to use it.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Based on the reported averages, only the shortest mode fits an 8-hour deadline.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Small stopwatch next to a giant hourglass filled with blue sand" width="1100" height="733"></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">In one sentence</p>
+  <p class="frase"><strong>You have a deadline and want to know if it’s worth giving the AI more time.</strong> This free guide compares two Astra modes, máximo and persistente, and gives you three things:</p>
+  <ul class="tres-j">
+    <li><b>the deadline calculator</b>: enter how many hours you have and see what fits;</li>
+    <li><b>the 3 deadlines</b>: due today, due tomorrow, and work that runs overnight;</li>
+    <li><b>the ready-to-use prompt</b>: your AI helps you decide and try it on a task of your own.</li>
+  </ul>
+  <p class="mut">The success rates come from OpenAI. The times are averages reported in an analysis of the launch. Actual times can vary. INEMA did not rerun the tests.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+  <p class="kicker">Who it is for</p>
+  <h2>This is for you if…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="../assets/quem-prazo.jpg" alt="A professional checks their watch in front of a closed laptop" loading="lazy" width="760" height="507">
+      <h3>Your work is due at a set time</h3>
+      <p>A better answer does you no good after the deadline. You need to know up front if there’s enough time.</p>
+      <p class="usa">Use <b>the deadline calculator</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-pesquisa.jpg" alt="A researcher in a lab coat with blank sheets of paper on a lab bench" loading="lazy" width="760" height="507">
+      <h3>You have a tough problem and can wait</h3>
+      <p>Maybe you’re studying, doing research, or tackling a calculation no one has solved. The wait can be worth it if you know how to check the answer.</p>
+      <p class="usa">Use <b>the ready-to-use prompt</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-codigo.jpg" alt="A programmer with her arms crossed beside a laptop at night" loading="lazy" width="760" height="507">
+      <h3>You’re thinking about letting the AI run overnight</h3>
+      <p>It feels like it costs you nothing because you’re asleep. But if it finishes at five in the morning, you’ll have little time to fix mistakes.</p>
+      <p class="usa">Use <b>the 3 deadlines</b></p></article>
+  </div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+  <figure class="largo topo-sec"><img src="../assets/banner-grade-en.jpg" alt="Fast mode, slow mode, accuracy gain, average time, your deadline, decision" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">How it works</p>
+  <h2>From deadline to decision in 3 steps</h2>
+  <p class="sub">Start with your deadline. Look at the score after that.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Figure out how many hours you have</h3></header>
+      <div class="quem"><span class="tag">You</span><p>Count the hours until your deadline and set aside time to check the answer.</p></div>
+      <p class="porque"><span>Why</span>If the AI takes until the deadline, you’ll have no time to catch mistakes.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>Weigh the accuracy gain against the wait</h3></header>
+      <div class="quem"><span class="tag prog">The program</span><p>It shows the accuracy rate and average time for each mode. It tells you which mode fits the time you have.</p></div>
+      <p class="porque"><span>Why</span>"11 points higher" sounds good. "11 points higher, 12 hours later" helps you decide.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Test it with a task of your own</h3></header>
+      <div class="quem"><span class="tag ia">The AI</span><p>It does the same task in both modes.</p></div>
+      <div class="quem"><span class="tag">You</span><p>Write down when you got the first answer you could use.</p></div>
+      <p class="porque"><span>Why</span>Published tests use very hard problems. Fast mode might be enough for your task.</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+  <p class="kicker">The 3 deadlines</p>
+  <h2>Same choice, three deadlines</h2>
+  <p class="sub">"Maximum" is Astra’s highest effort setting for everyday use. "Persistent" is the new mode that keeps working for hours. These times are averages. Your task could take less time or much longer.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="8">
+        <div class="ctl"><span>8-hour deadline</span><button type="button" data-btn>Pausar</button></div>
+        <div class="raia">
+          <p class="lbl">Maximum · 44 min</p><div class="pista"><i data-at="1" class="cb" style="--w:5.2%"></i></div>
+          <p class="lbl">Persistent · 13 hr</p><div class="pista"><i data-at="3" class="nc" style="--w:92.8%"></i></div>
+          <span class="limite" data-at="2"><b>8 hr</b></span>
+        </div>
+        <p class="veredito s" data-at="6">Persistent misses the deadline by 5 hours.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Deadline 1 · math</p>
+        <h3>Due today</h3>
+        <p class="bom">Only Maximum mode finishes in time.</p>
+        <p>On the math research test, Maximum mode took 44 minutes on average. Persistent mode took 13 hours. With an 8-hour deadline, the more accurate mode runs out of time. The mode with the lower score is the right choice here.</p>
+        <p class="analogia"><b>Like in everyday life:</b> the better restaurant is across town, and you only have an hour for lunch.</p>
+        <ul class="chips"><li>Maximum: 67.3%</li><li>Persistent: 78.5%</li><li>Finishes in time: Maximum</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="7">
+        <div class="ctl"><span>Out of every 100 problems</span><button type="button" data-btn>Pausar</button></div>
+        <div class="cem" aria-hidden="true"><i data-at="1" style="--n:67"></i><i data-at="3" style="--n:11"></i></div>
+        <div class="leg2"><span data-at="1"><b>67</b> with Maximum</span><span data-at="3"><b>+11</b> with Persistent</span></div>
+        <p class="veredito k" data-at="5">With 14 hours, both finish in time on average.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Deadline 2 · math</p>
+        <h3>Due tomorrow</h3>
+        <p class="bom">Now you can weigh the gain in accuracy.</p>
+        <p>The score goes up by 11.2 percentage points. That’s about 11 more problems right out of every 100. You’ll wait nearly 18 times as long. With a 14-hour deadline, Persistent finishes in time on average, but you only have an hour to review the answer. A small delay eats up that extra time.</p>
+        <p class="analogia"><b>Like in everyday life:</b> you book two meetings back to back. It works on paper. In practice, any delay throws off the second meeting.</p>
+        <ul class="chips"><li>+11.2 percentage points</li><li>17.7 times as long</li><li>1 hr to spare</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="8">
+        <div class="ctl"><span>Started at 10 AM</span><button type="button" data-btn>Pausar</button></div>
+        <svg class="noite" viewBox="0 0 360 176" role="img" aria-label="Maximum mode finishes at 10:39 AM. Persistent mode finishes at 5:24 AM the next day.">
+          <rect x="130" y="14" width="180" height="112" rx="8" class="esc"/><text x="220" y="36" text-anchor="middle" class="lua">night</text>
+          <path class="chao" d="M10 126H350"/>
+          <g class="hs"><text x="10" y="148">10 AM</text><text x="130" y="148" text-anchor="middle">6 PM</text><text x="220" y="148" text-anchor="middle">Midnight</text><text x="310" y="148" text-anchor="middle">6 AM</text></g>
+          <path data-at="1" class="l1" d="M12 68H20"/><text data-at="1" x="30" y="73" class="tx">10:39 AM</text>
+          <path data-at="3" class="l2" d="M12 102H120"/><path data-at="4" class="l2" d="M120 102H220"/><path data-at="5" class="l2" d="M220 102H301"/>
+          <text data-at="6" x="300" y="88" text-anchor="end" class="tx2">5:24 AM the next day</text>
+        </svg>
+        <p class="veredito a" data-at="7">The answer arrives before dawn. Who’s up to check it?</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Deadline 3 · programming</p>
+        <h3>Work that runs overnight</h3>
+        <p class="bom">Accuracy improved more, and the wait grew longer too.</p>
+        <p>KernelGen 1P tests highly specialized programming for AI chips. The accuracy rate rose from 60.8% to 76.5%. The average time went from 39 minutes to 19 hours and 24 minutes. If you start at 10 AM, you get the answer at 5:24 AM the next day.</p>
+        <p class="analogia"><b>Like in everyday life:</b> you can leave your laundry in the washer and go to bed as long as you don’t need it dry by seven.</p>
+        <ul class="chips"><li>+15.7 percentage points</li><li>almost 30 times as long</li><li>needs 20 hr or more</li></ul>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th></th><th>Math, Maximum</th><th>Math, Persistent</th><th>KernelGen, Maximum</th><th>KernelGen, Persistent</th></tr></thead>
+    <tbody>
+      <tr><th>Accuracy rate</th><td>67.3%</td><td>78.5%</td><td>60.8%</td><td>76.5%</td></tr>
+      <tr><th>Reported average time</th><td>44 min</td><td>13 hr</td><td>39 min</td><td>19 hr 24 min</td></tr>
+      <tr><th>Finishes within 8 hr?</th><td>yes ✓</td><td>no ✗</td><td>yes ✓</td><td>no ✗</td></tr>
+      <tr><th>Finishes within 14 hr?</th><td>yes ✓</td><td>yes, with 1 hr to spare</td><td>yes ✓</td><td>no ✗</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Important questions</p>
+  <h2>Two questions before you let the AI run</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>If the average is within my deadline, am I safe?</h3>
+  <p class="sub">No. Some responses take less time than the average, and some take longer.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="../assets/questao-prazo.jpg" alt="A person carrying a folder runs toward a closing glass door" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>How to protect yourself</h3>
+      <ul class="lista sim">
+        <li><div><strong>Get a response early.</strong><span>Run short mode first. If long mode takes too long, you’ll already have something to turn in.</span></div></li>
+        <li><div><strong>Set a cutoff time.</strong><span>When time’s up, use the response you have, even if you’re still waiting for the other one.</span></div></li>
+        <li><div><strong>Set aside time to check.</strong><span>Even in long mode, more than 2 out of 10 responses were wrong in these tests.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Like in everyday life:</b> the drive to the airport is supposed to take 30 minutes. If you can’t miss your flight, you don’t wait until 30 minutes before it leaves.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>What if I try short mode several times?</h3>
+  <p class="sub">It’s worth testing. You can fit 17 attempts of 44 minutes each into 13 hours. We couldn’t find a published comparison.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="../assets/questao-tentar.jpg" alt="Four small darts in one target and one large dart in another" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>When each approach helps</h3>
+      <ul class="lista sim">
+        <li><div><strong>Several attempts in short mode, if the right answer is easy to spot.</strong><span>Stop at the first response that passes your check.</span></div></li>
+        <li><div><strong>One attempt in long mode, if the work builds step by step.</strong><span>Each step builds on what the previous one found.</span></div></li>
+        <li><div><strong>Neither mode, if you can’t check the answers.</strong><span>More responses will only leave you with more doubts if you can’t check them.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Like in everyday life:</b> you can try twenty keys in a padlock pretty quickly. If you’re writing a book, twenty versions of the first page won’t get it written.</p>
+  </div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Before you install</p>
+  <h2>What you need and what the kit can tell you</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>What you need</h3>
+      <ul class="lista sim">
+        <li><div><strong>For the calculator: a web browser.</strong><span>It works on your phone. You don’t need an account or a key for a paid service.</span></div></li>
+        <li><div><strong>To decide with AI: any AI chatbot.</strong><span>You can use ChatGPT or Claude if you already use one of them.</span></div></li>
+        <li><div><strong>To try persistent mode: Codex.</strong><span>Codex is the OpenAI app that works with your files. You’ll find persistent mode in its settings. The "máximo" option is the highest effort level for everyday use. See how to install it on the <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex website</a>.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>What the kit can’t do</h3>
+      <ul class="lista">
+        <li><div><strong>Turn on persistent mode.</strong><span>The calculator only runs the numbers. It doesn’t connect to Astra.</span></div></li>
+        <li><div><strong>Tell you how long your task will take.</strong><span>It uses averages from two difficult tests.</span></div></li>
+        <li><div><strong>Tell you how much of your subscription you’ll use.</strong><span>Running Codex for hours uses more of your subscription allowance. We didn’t measure how much.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">In practice</p>
+  <h2>Decide based on your deadline</h2>
+  <ol class="tres">
+    <li><p><a href="../../kit/">Open the calculator</a>, enter 8 hours, and see which mode fits. Then change it to 14.</p></li>
+    <li><p>Now enter how much time you actually have before your deadline, after setting aside time to review the answer.</p></li>
+    <li><p>Paste the prompt below into the AI you already use and answer its questions. <strong>Always start with the short mode (máximo)</strong> so you have an answer to fall back on.</p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>This prompt is for the AI. Just copy it.</p>
+      <button class="btn" id="copiar" type="button"><span id="copiarTxt">Copy the prompt</span></button>
+    </div>
+<pre id="pedidoTxt">I want to decide whether to let an AI work on my task for hours or use the shorter mode. Help me decide before you start the task.
+
+Published results for GPT-6.3 Astra, for reference:
+- Math research: 67.3% correct in máximo mode (reported average of 44 minutes) and 78.5% in persistente mode (780 minutes).
+- KernelGen 1P, a highly specialized coding test: 60.8% in máximo mode (39 minutes) and 76.5% in persistente mode (1164 minutes).
+The scores come from OpenAI. The times are reported averages and may vary.
+
+1. Ask what the task is, when it’s due, and how much time I need to review the answer. Wait for my reply.
+2. Subtract review time from the time I have until the deadline. Tell me which mode’s average runtime fits and show the math.
+3. Tell me whether my task is similar to these tests. If it isn’t, tell me the numbers don’t apply to my task.
+4. Set up a test. Run the same task in both short and long modes. Repeat the short run if time allows. Say what counts as a good answer.
+5. Give me a log to fill out with the start time, when I got the first usable answer, how many minutes I spent fixing it, and what errors remained.
+6. Tell me when to stop waiting and submit what I have.
+Use plain language.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>Just want to try it without installing anything?</h3><p class="mut"><a href="../../kit/">Open the calculator in your browser</a> (in Portuguese) and change the time limit.</p></div>
+    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">There’s no installer. You’ll find the calculator in the <a href="https://github.com/inematds/astra63-persistencia" target="_blank" rel="noopener">github.com/inematds/astra63-persistencia</a> repository.</p></div>
+    <div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/inematds/astra63-persistencia/blob/main/README.en.md" target="_blank" rel="noopener">README</a> lists the commands and files. To build it from scratch, see the <a href="https://github.com/inematds/astra63-persistencia/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+  </div>
+</div></div></section>
+
 <!-- VIDEO: explicavideo astra63-persistencia -->
-<section id="quem"><div class="wrap"><div class="kicker">Who it's for</div><div class="boxgrid"><article class="tile"><h3>Anyone working to a deadline</h3><p>Check whether the average fits within your shift.</p></article><article class="tile"><h3>Researchers</h3><p>Compare the gains in percentage points across two problems.</p></article><article class="tile"><h3>Queue managers</h3><p>Include the time to the first correct result.</p></article></div></div></section>
-<section id="passos"><div class="wrap"><div class="kicker">How it works</div><img class="full" src="../assets/banner-grade-en.jpg" alt="Persistence" loading="lazy"><div class="boxgrid"><article class="tile"><h3>01 · Make a prediction</h3><p>The difference is 11.2 percentage points. The reported average of 13 hours is almost 18 times the initial 44 minutes.</p></article><article class="tile"><h3>02 · See the result in the kit</h3><p>For math, enter 8 hours. Only the maximum-effort scenario fits. Change it to 14 hours and compare.</p></article><article class="tile"><h3>03 · Check the limit</h3><p>The benchmarks use selected difficult problems. Compare the result with several short attempts that fit within the same deadline, and record the first acceptable answer.</p></article></div></div></section>
-<section id="cenarios"><div class="wrap"><div class="kicker">Two scenarios</div><article class="exp"><svg viewBox="0 0 400 160" role="img" aria-label="67.3% → 78.5% · 0–100%"><text class="chart" style="font-size:17px" x="22" y="34">67.3% → 78.5% · 0–100%</text><rect x="22" y="60" height="15" width="270" fill="#343840"/><rect class="bar" data-max="181.71" x="22" y="60" height="15" width="0" fill="#51c9c2"/><text class="chart" style="font-size:16px" x="300" y="73">67.3%</text><rect x="22" y="108" height="15" width="270" fill="#343840"/><rect class="bar" data-max="211.95" x="22" y="108" height="15" width="0" fill="#facc15"/><text class="chart" style="font-size:16px" x="300" y="121">78.5%</text></svg><div><h3>Compare the gain</h3><p>The difference is 11.2 percentage points. The reported average of 13 hours is almost 18 times the initial 44 minutes.</p></div></article><article class="exp"><svg viewBox="0 0 400 160" role="img" aria-label="KernelGen · 0–100%"><text class="chart" style="font-size:17px" x="22" y="34">KernelGen · 0–100%</text><rect x="22" y="60" height="15" width="270" fill="#343840"/><rect class="bar" data-max="164.16" x="22" y="60" height="15" width="0" fill="#51c9c2"/><text class="chart" style="font-size:16px" x="300" y="73">60.8%</text><rect x="22" y="108" height="15" width="270" fill="#343840"/><rect class="bar" data-max="206.55" x="22" y="108" height="15" width="0" fill="#facc15"/><text class="chart" style="font-size:16px" x="300" y="121">76.5%</text></svg><div><h3>Set a deadline</h3><p>KernelGen 1P measures the ability to program high-performance routines. With 14 hours, only the average for maximum effort fits within the test. With 19.4 hours, both fit.</p></div></article><button class="btn ghost" id="pause">Pause</button><table class="tab"><thead><tr><th>Scenario</th><th>Result</th><th>Interpretation</th></tr></thead><tbody><tr><td>Math</td><td>67.3% → 78.5%</td><td>+11.2 points</td></tr><tr><td>KernelGen 1P</td><td>60.8% → 76.5%</td><td>+15.7 points</td></tr></tbody></table></div></section>
-<section id="importantes"><div class="wrap"><div class="kicker">Key questions</div><h2>Can more time solve any task?</h2><p>The benchmarks use selected difficult problems. Compare the result with several short attempts that fit within the same deadline, and record the first acceptable answer.</p></div></section>
-<section id="precisa"><div class="wrap"><div class="kicker">Before installing</div><div class="boxgrid"><article class="tile"><h3>What you need</h3><p>An up-to-date browser. The example runs locally and requires no API key.</p></article><article class="tile"><h3>What the kit doesn't promise</h3><p>Results depend on the task and the inputs. The demo doesn't run the model live.</p></article></div></div></section>
-<section id="comecar"><div class="wrap"><div class="kicker">In practice</div><p>For math, enter 8 hours. Only the maximum-effort scenario fits. Change it to 14 hours and compare.</p><pre id="pedidoTxt">Compare Max and Persistent. Math scores are 67.3% in 44 minutes and 78.5% in 780 minutes. KernelGen scores are 60.8% in 39 minutes and 76.5% in 1,164 minutes. Calculate the gain in percentage points and the runtime ratio. Which average fits within eight hours?</pre><button class="btn" id="copiar">Copy</button><div class="boxgrid"><article class="tile"><h3>Just want to understand it?</h3><p><a href="../../kit/">Open the kit in Portuguese</a></p></article><article class="tile"><h3>Where can I download it?</h3><p><a href="https://github.com/inematds/astra63-persistencia">Code and files ↗</a></p></article><article class="tile"><h3>Is it technical?</h3><p><a href="../../PLAYBOOK.en.md">Build from scratch</a></p></article></div></div></section>
-<section id="prova"><div class="wrap"><div class="kicker">Result · 12/12/2026</div><h2>Math · 67.3% → 78.5% · +11.2 points</h2><p>KernelGen 1P · 60.8% → 76.5% · +15.7 points</p><a href="../../kit/">Check the expected result ↗</a></div></section><section id="perguntas"><div class="wrap"><div class="kicker">Questions</div><details><summary>How do I reproduce it?</summary><p>For math, enter 8 hours. Only the maximum-effort scenario fits. Change it to 14 hours and compare.</p></details><details><summary>Data source</summary><p>Astra's persistent mode can review attempts for hours. In mathematical research, the published success rate rose from 67.3% to 78.5%. How long can you wait for that gain?</p><a href="https://www.youtube.com/watch?v=k55Ol4E_hFY&amp;t=342s">Times reported in video 3, starting at 5 min 42 sec</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI · GPT-6.3 Astra</a></details></div></section>
-<section id="serie"><div class="wrap"><div class="kicker">Full series</div><div class="boxgrid"><article class="tile"><h3><a href="https://inematds.github.io/gpt-astra6.3-geral/guia/en/">00 · Comparison ↗</a></h3><p>What does accuracy cost?</p><details><summary>Prompt for the agent</summary><p>Compare four models on the same task. Report the benchmark, cost, unit, score difference, and one situation where your recommendation would change.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-produtividade/guia/en/">01 · Audit ↗</a></h3><p>Which time is correct?</p><details><summary>Prompt for the agent</summary><p>Read the three fictional notices. Normalize the times, compare the links with the official page, and list only confirmed conflicts. Do not send or edit any messages.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-criatividade/guia/en/">02 · Simulation ↗</a></h3><p>Where does the queue back up?</p><details><summary>Prompt for the agent</summary><p>Create a queue that runs for ten rounds with editable arrivals and capacity. Show the total completed and the queue length. Check that together they account for all arrivals.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-persistencia/guia/en/">03 · Persistence ↗</a></h3><p>What's the wait worth?</p><details><summary>Prompt for the agent</summary><p>Compare Max and Persistent. Math scores are 67.3% in 44 minutes and 78.5% in 780 minutes. KernelGen scores are 60.8% in 39 minutes and 76.5% in 1,164 minutes. Calculate the gain in percentage points and the runtime ratio. Which average fits within eight hours?</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-inema-lab/guia/en/">04 · INEMA Experiment ↗</a></h3><p>What did the AI notice?</p><details><summary>Prompt for the agent</summary><p>Classify anonymized records using predefined categories. Return one category per ID. Do not read external files or run commands. Flag anything that needs confirmation.</p></details></article></div></div></section></main><footer><div class="wrap"><a href="#top">Back to the top</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a> · INEMA.CLUB / 2026</div></footer>
+
+
+
+<section id="prova"><div class="wrap">
+  <p class="kicker">Measured</p>
+  <h2>What the published results say about the two modes</h2>
+  <div class="numeros">
+    <div class="numero"><b>+11.2</b><span>percentage points on research math problems, from 67.3% to 78.5%. OpenAI reported these scores.</span></div>
+    <div class="numero"><b>+15.7</b><span>percentage points on KernelGen 1P, from 60.8% to 76.5%. OpenAI reported these scores.</span></div>
+    <div class="numero"><b>13 h</b><span>was the reported average on the math test, compared with 44 minutes in max mode.</span></div>
+    <div class="numero"><b>24 h</b><span>was the time limit OpenAI set for each problem on the math test.</span></div>
+  </div>
+  <p class="sub fonte">The scores and 24-hour limit come from the <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI announcement</a>, which we read on December 13, 2026. OpenAI ran these tests internally using difficult problems. The announcement leaves out the average times. An analysis of the launch reported them, and we did not measure them ourselves.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Questions</p>
+  <h2>Questions before you start</h2>
+  <div class="faq">
+    <details><summary>Do I need to know how to code?</summary><p>No. The calculator opens in your browser, and you can copy and paste the prompt into your AI tool.</p></details>
+    <details><summary>Does it cost anything?</summary><p>The material is free. Testing persistent mode uses your OpenAI account, and running it for hours uses more of your usage allowance.</p></details>
+    <details><summary>What does the AI do for all those hours?</summary><p>According to OpenAI, the AI tries different approaches, questions its assumptions, and uses what it learns to improve its next attempt.</p></details>
+    <details><summary>Does it work for writing, spreadsheets, or presentations?</summary><p>The numbers on this page come from tests with very hard math and coding problems. To see how it works for you, try it on one of your own tasks.</p></details>
+    <details><summary>Can I leave it running and shut down my computer?</summary><p>It depends on where the task runs. It could run on your computer or in the cloud. Do a quick test before leaving it running overnight.</p></details>
+  </div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+  <h2>How long can you wait for a better answer?</h2>
+  <p><a href="../../kit/">The calculator</a> is free, and you’ll find plenty more free resources online at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>.</p>
+  <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
+  <p class="tresv"><span>In the same series:</span> <a href="https://inematds.github.io/gpt-astra6.3-geral/guia/en/">Comparison</a><a href="https://inematds.github.io/astra63-produtividade/guia/en/">Audit</a><a href="https://inematds.github.io/astra63-criatividade/guia/en/">Simulation</a><a href="https://inematds.github.io/astra63-inema-lab/guia/en/">Teste das 22 falhas</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>Worth waiting 13 hours? · an INEMA kit</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/astra63-persistencia" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
 <script>
-const T=document.getElementById('tema'),P=document.getElementById('pause'),C=document.getElementById('copiar')
-function theme(v){document.body.classList.toggle('light',v);T.textContent=v?'Dark theme':'Light theme';try{localStorage.setItem('astra-theme',v?'light':'dark')}catch{}}
-try{theme(localStorage.getItem('astra-theme')==='light')}catch{}
-T.onclick=()=>theme(!document.body.classList.contains('light'))
-C.onclick=async()=>{let t=document.getElementById('pedidoTxt');try{await navigator.clipboard.writeText(t.textContent);C.textContent='Copied'}catch{getSelection().selectAllChildren(t);C.textContent='Select and copy the text'}}
-let start=performance.now(),active=!matchMedia('(prefers-reduced-motion: reduce)').matches
-function draw(now){const x=active?Math.min(1,(now-start)%5000/2700):1
-document.querySelectorAll('.bar').forEach(n=>n.setAttribute('width',x*n.dataset.max))
-document.querySelectorAll('.hand').forEach(n=>n.setAttribute('transform','rotate('+x*n.dataset.max+' 336 66)'))
-document.querySelectorAll('.moving').forEach(n=>n.setAttribute('cx',35+x*295))
-document.querySelectorAll('svg').forEach(s=>{let ds=s.querySelectorAll('.dot');ds.forEach((n,j)=>n.style.opacity=j<ds.length*x?1:.1)})
-if(active)requestAnimationFrame(draw)}
-P.onclick=()=>{active=!active;P.textContent=active?'Pause':'Replay';if(active){start=performance.now();requestAnimationFrame(draw)}}
-if(!active)P.textContent='Replay';draw(start)
-</script></body></html>
+var T={"temaClaro": "Light theme", "temaEscuro": "Dark theme", "copiado": "Copied", "avisoCopiado": "Prompt copied.", "selecione": "Select the text and copy", "pausar": "Pause", "repetir": "Replay"};
+(function(){
+  var K='astra63-persistencia-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

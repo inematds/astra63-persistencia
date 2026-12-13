@@ -1,23 +1,80 @@
-# GPT-6.3 Astra · What's the wait worth?
+# Worth waiting 13 hours? · GPT-6.3 Astra’s persistent mode
 
-[![Astra](guia/assets/banner-en.jpg)](https://inematds.github.io/astra63-persistencia/guia/en/)
+[![Worth waiting 13 hours? More time improved accuracy. Does it fit your deadline?](guia/assets/banner-en.jpg)](https://inematds.github.io/astra63-persistencia/guia/en/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guide](https://inematds.github.io/astra63-persistencia/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Open the kit in Portuguese](https://inematds.github.io/astra63-persistencia/kit/)
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Compare the accuracy gain with the reported runtime. Try a deadline that makes sense for your workflow.
+## What it is
 
-Astra's persistent mode can review attempts for hours. In mathematical research, the published success rate rose from 67.3% to 78.5%. How long can you wait for that gain?
+This calculator helps you decide whether you have time to let your AI work longer. GPT-6.3 Astra, OpenAI’s AI, now has a persistent mode that can work on the same problem for hours. On a math test, it scored 78.5% versus 67.3%, with reported average times of 13 hours versus 44 minutes. Enter how many hours you have to see which mode fits. There’s also a ready-to-use prompt to help you decide with your AI. All you need is a browser.
+
+## 📖 User guide
+
+Full guide **https://inematds.github.io/astra63-persistencia/guia/en/**
+
+Open the calculator in your browser (in Portuguese) at https://inematds.github.io/astra63-persistencia/kit/
+
+<!-- VIDEO: astra63-persistencia -->
+
+## Start by pasting this prompt into your AI
+
+```text
+I want to decide whether to let an AI work on my task for hours or use the shorter mode. Help me decide before you start the task.
+
+Published results for GPT-6.3 Astra, for reference:
+- Math research: 67.3% correct in máximo mode (reported average of 44 minutes) and 78.5% in persistente mode (780 minutes).
+- KernelGen 1P, a highly specialized coding test: 60.8% in máximo mode (39 minutes) and 76.5% in persistente mode (1164 minutes).
+The scores come from OpenAI. The times are reported averages and may vary.
+
+1. Ask what the task is, when it’s due, and how much time I need to review the answer. Wait for my reply.
+2. Subtract review time from the time I have until the deadline. Tell me which mode’s average runtime fits and show the math.
+3. Tell me whether my task is similar to these tests. If it isn’t, tell me the numbers don’t apply to my task.
+4. Set up a test. Run the same task in both short and long modes. Repeat the short run if time allows. Say what counts as a good answer.
+5. Give me a log to fill out with the start time, when I got the first usable answer, how many minutes I spent fixing it, and what errors remained.
+6. Tell me when to stop waiting and submit what I have.
+Use plain language.
+```
+
+## Limitations
+
+- The accuracy rates come from OpenAI’s internal evaluations on difficult problems.
+- The average times come from analysis of the launch. The announcement didn’t include these figures, and INEMA didn’t measure them.
+- An average doesn’t guarantee when you’ll get a response.
+- We didn’t measure cost or subscription usage.
+
+---
+
+## Technical setup
+
+You’ll need a browser. To run it locally, you’ll also need `git` and Python 3. No API key is required.
+
+```sh
+git clone https://github.com/inematds/astra63-persistencia.git
+cd astra63-persistencia
+python3 -m http.server 8091 --bind 127.0.0.1
+```
+
+Open http://127.0.0.1:8091/kit/
+
+| File | What it is |
+|---|---|
+| `kit/index.html` | The calculator (in Portuguese), with a test selector, a deadline field, accuracy rates, and average times |
+| `guia/` | This explanation in three languages |
+
+To try it, choose a test, enter your deadline, and compare the modes. The test and mode names below match the Portuguese interface.
+
+| Test | Deadline | Expected result |
+|---|---|---|
+| Pesquisa matemática | 8 h | Only `máximo` fits |
+| Pesquisa matemática | 14 h | Both modes fit |
+| Programação muito especializada (KernelGen 1P) | 14 h | Only `máximo` fits |
 
 ## The process from start to finish
 
-1. 🧠 Open the example in your browser · `kit/index.html`
-2. ⚙️ Check the expected result · For math, enter 8 hours. Only the maximum-effort scenario fits. Change it to 14 hours and compare.
-3. 🤖 Compare with a different input · Compare Max and Persistent. Math scores are 67.3% in 44 minutes and 78.5% in 780 minutes. KernelGen scores are 60.8% in 39 minutes and 76.5% in 1,164 minutes. Calculate the gain in percentage points and the runtime ratio. Which average fits within eight hours?
+1. 🧠 Record the published accuracy rates and reported average times · `kit/index.html`
+2. ⚙️ Compare the deadline you entered with each average · same page
+3. 🤖 Decide with your AI and set up the test · prompt above
+4. 🤖 Run the shorter mode first, then the longer one
+5. 🧠 Record when you got the first usable answer and submit your work by the deadline
 
-## Limits
-
-The benchmarks use selected difficult problems. Compare the result with several short attempts that fit within the same deadline, and record the first acceptable answer. 
-
-[OpenAI · GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
-
-<!-- VIDEO: astra63-persistencia -->
+Build from scratch with the [PLAYBOOK](PLAYBOOK.en.md) · Find the accuracy rates in the [OpenAI announcement](https://openai.com/index/introducing-gpt-6-3-astra/)
