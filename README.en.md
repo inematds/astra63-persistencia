@@ -42,6 +42,22 @@ Use plain language.
 - An average doesn’t guarantee when you’ll get a response.
 - We didn’t measure cost or subscription usage.
 
+## What’s in the kit
+
+This kit helps you decide before you start whether Persistent mode fits your deadline or Maximum mode is the better choice. Here’s what you get:
+
+**What’s in the kit**
+
+- **[Deadline calculator](kit/index.html)**: compares the hours you enter with each mode’s average time and tells you whether both modes fit, only Maximum fits, or neither fits.
+- **[Accuracy and wait time comparison](kit/index.html)**: shows how many percentage points Persistent gains and how many times as long it takes on two hard tests.
+- **[Ready-to-use prompt](README.en.md)**: tells your AI to ask for your deadline, show the math, set up a test with a task of your own, and set a time to stop.
+
+**What else is included**
+
+- **[Guide to building it from scratch](PLAYBOOK.en.md)**: walks you through rebuilding the calculator in an empty folder, with the complete code and a prompt for your coding AI.
+- **[Examples to check the math](README.en.md)**: gives you 8-hour and 14-hour deadlines with the expected results so you can check that the calculator works.
+- **[English and Spanish versions](PLAYBOOK.en.md)**: includes the overview and build guide in both languages so you can share them with people who don’t read Portuguese.
+
 ---
 
 ## Technical setup

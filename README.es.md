@@ -42,6 +42,22 @@ Escribe con palabras sencillas.
 - Un promedio no garantiza una hora de entrega.
 - No medimos el costo ni el consumo de la suscripción.
 
+## Qué incluye el kit
+
+Este kit te ayuda a saber, antes de empezar, si el modo persistente de la IA cabe en tu plazo o si te conviene usar el modo máximo. Para eso, recibes lo siguiente:
+
+**Los componentes principales**
+
+- **[Calculadora de plazos](kit/index.html)**: compara las horas que escribes con el tiempo promedio de cada modo y te dice si llegan a tiempo los dos, solo el más rápido o ninguno.
+- **[Comparación de aciertos y tiempos](kit/index.html)**: muestra, en dos pruebas difíciles, cuántos puntos más obtiene el modo persistente y cuántas veces el tiempo del modo máximo tarda.
+- **[Instrucción lista para usar con tu IA](README.es.md)**: le indica a la IA que te pregunte cuál es tu plazo, te muestre el cálculo, prepare una prueba con una tarea tuya y fije la hora de parar.
+
+**Qué más incluye**
+
+- **[Manual para crear la calculadora desde cero](PLAYBOOK.es.md)**: te enseña a crear la calculadora en una carpeta vacía, con el código completo y una instrucción para la IA que usas para programar.
+- **[Ejemplos para comprobar el cálculo](README.es.md)**: incluye plazos de 8 y 14 horas con los resultados esperados para que compruebes si la calculadora funciona bien.
+- **[Textos en inglés y español](PLAYBOOK.en.md)**: incluye la presentación y el manual en ambos idiomas para que los compartas con quienes no leen portugués.
+
 ---
 
 ## Instalación técnica

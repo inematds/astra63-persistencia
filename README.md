@@ -42,6 +42,22 @@ Escreva em linguagem simples.
 - Média não garante hora de entrega.
 - Não medimos custo nem consumo da assinatura.
 
+## O que vem no kit
+
+Este kit serve para você saber, antes de começar, se o modo longo da IA cabe no seu prazo ou se é melhor ficar no modo mais curto. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Calculadora de prazo](kit/index.html)**: compara as horas que você digita com o tempo médio de cada modo e diz se cabem os dois, só o mais curto ou nenhum.
+- **[Comparação de acerto e demora](kit/index.html)**: mostra, em dois testes difíceis, quantos pontos o modo longo acerta a mais e quantas vezes ele demora mais.
+- **[Pedido pronto para a sua IA](README.md)**: orienta a IA a perguntar seu prazo, mostrar a conta, montar um teste com a sua tarefa e marcar a hora de parar.
+
+**O que vem junto**
+
+- **[Manual para montar do zero](PLAYBOOK.md)**: ensina a refazer a calculadora numa pasta vazia, com o código completo e um pedido para a IA que programa.
+- **[Exemplos para conferir a conta](README.md)**: traz prazos de 8 e 14 horas com a resposta esperada, para você ver se a calculadora está certa.
+- **[Textos em inglês e espanhol](PLAYBOOK.en.md)**: repete a apresentação e o manual nos dois idiomas, para você passar a quem não lê português.
+
 ---
 
 ## Instalação técnica
