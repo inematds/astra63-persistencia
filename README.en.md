@@ -42,6 +42,13 @@ Use plain language.
 - An average doesn’t guarantee when you’ll get a response.
 - We didn’t measure cost or subscription usage.
 
+## How much it costs
+
+The guide, the calculator, and the ready-to-use prompt are free, with no API key. To decide, use the AI chatbot you already have. To try persistent mode, you need Codex, and hours of work use more of your subscription. Check the price on the official website.
+
+- **🧠 AI:** It helps you decide, sets up the test, and does your task in short and long modes. All of this uses your plan's limit.
+- **⚙️ Software, no AI:** The calculator runs in your browser, even on your phone. It only runs the numbers already saved on the page and doesn't talk to any AI.
+
 ## What’s in the kit
 
 This kit helps you decide before you start whether Persistent mode fits your deadline or Maximum mode is the better choice. Here’s what you get:

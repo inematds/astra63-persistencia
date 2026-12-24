@@ -42,6 +42,13 @@ Escreva em linguagem simples.
 - Média não garante hora de entrega.
 - Não medimos custo nem consumo da assinatura.
 
+## Quanto custa
+
+O guia, a calculadora e o pedido pronto são gratuitos, sem chave de API. Para decidir, use a IA de conversa que você já tem. Para testar o modo persistente, você precisa do Codex, e horas de trabalho gastam mais da sua assinatura. Confira o preço no site oficial.
+
+- **🧠 IA:** Ajuda você a decidir, monta o teste e faz a sua tarefa nos modos curto e longo. Tudo isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** A calculadora roda no navegador, até no celular. Ela só faz conta com números já gravados na página e não conversa com nenhuma IA.
+
 ## O que vem no kit
 
 Este kit serve para você saber, antes de começar, se o modo longo da IA cabe no seu prazo ou se é melhor ficar no modo mais curto. Para isso, você recebe:

@@ -42,6 +42,13 @@ Escribe con palabras sencillas.
 - Un promedio no garantiza una hora de entrega.
 - No medimos el costo ni el consumo de la suscripción.
 
+## Cuánto cuesta
+
+La guía, la calculadora y la instrucción lista para usar son gratuitas, sin clave de API. Para decidir, usa la IA de chat que ya tienes. Para probar el modo persistente, necesitas Codex, y las horas de trabajo consumen más de tu suscripción. Consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Te ayuda a decidir, arma la prueba y hace tu tarea en los modos corto y largo. Todo eso consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** La calculadora funciona en el navegador, incluso en el celular. Solo hace cálculos con números ya guardados en la página y no se comunica con ninguna IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a saber, antes de empezar, si el modo persistente de la IA cabe en tu plazo o si te conviene usar el modo máximo. Para eso, recibes lo siguiente:
